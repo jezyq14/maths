@@ -1,7 +1,7 @@
 # Maths
 
 > [!IMPORTANT]
-> Serdecznie polecam zaprzyjaźnioną platformę do szponterskiego uczenia się matmy [Socratic](https://socratic.pzpl.ovh).
+> Serdecznie polecam zaprzyjaźnioną platformę do uczenia się matmy [Socratic](https://socratic.pzpl.ovh).
 
 Moje próby nauki do matury rozszerzonej z matematyki.
 
