@@ -1,5 +1,8 @@
 # Maths
 
+> [!IMPORTANT]
+> Serdecznie polecam zaprzyjaźnioną platformę do szponterskiego uczenia się matmy [Socratic](https://socratic.pzpl.ovh).
+
 Moje próby nauki do matury rozszerzonej z matematyki.
 
 Zadania robię w [Rnote](https://rnote.flxzt.net/).
@@ -23,3 +26,4 @@ Zadania robię w [Rnote](https://rnote.flxzt.net/).
 #### Rozszerzone
 
 - Maj 2026 - 4, 5, 6, 8
+
